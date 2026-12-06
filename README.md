@@ -4,7 +4,7 @@
 
 Pick a month and a year, and the dashboard shows the five songs that ruled the chart that month, how each one climbed and fell week by week, and the month's #1 with its points, peak and weeks on the chart.
 
-**[View it on Tableau Public →](TABLEAU_PUBLIC_URL)**
+**[View it on Tableau Public →](https://public.tableau.com/shared/FN5QY9NSD)**
 
 <!-- Screenshots: save them as docs/dashboard-desktop.png and docs/dashboard-phone.png, then remove these comment markers.
 <p>
