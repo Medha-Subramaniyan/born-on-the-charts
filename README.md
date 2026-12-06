@@ -6,12 +6,7 @@ Pick a month and a year, and the dashboard shows the five songs that ruled the c
 
 **[View it on Tableau Public →](https://public.tableau.com/shared/FN5QY9NSD)**
 
-<!-- Screenshots: save them as docs/dashboard-desktop.png and docs/dashboard-phone.png, then remove these comment markers.
-<p>
-  <img src="docs/dashboard-desktop.png" alt="Desktop dashboard for December 2015: Adele's Hello at #1, the top 5 list with album covers, and the weekly chart position lines" width="72%">
-  <img src="docs/dashboard-phone.png" alt="The same dashboard in its phone layout" width="24%">
-</p>
--->
+![The dashboard for April 1975: "Philadelphia Freedom" by The Elton John Band at #1, the top 5 list with album covers, and each song's weekly chart position](docs/dashboard.png)
 
 ---
 
